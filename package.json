@@ -1,5 +1,5 @@
 {
-  "name": "grocery-admin-app",
+  "name": "@grocery/admin",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -10,6 +10,9 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@grocery/database": "workspace:*",
+    "@grocery/ui": "workspace:*",
+    "@grocery/utils": "workspace:*",
     "@hookform/resolvers": "^3.9.1",
     "@radix-ui/react-accordion": "1.2.2",
     "@radix-ui/react-alert-dialog": "1.1.4",
